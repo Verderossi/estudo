@@ -1,0 +1,247 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/*
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: #ffff;
+    box-shadow: 0 2px 10px rgb(0, 0, 0, 0.1);
+    position: sticky;   
+    top: 0;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: black;
+    cursor: pointer;
+    
+}
+
+.logo span{
+    color: blue;
+}
+.logo span:hover{
+    color: red;
+} 
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links li {
+    margin-left: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    padding: 8px 12px;
+    transition: 1s;
+}
+
+.nav-links a:hover {
+    color: white;
+    background-color: red;
+    border-radius: 15px;
+}
+
+.btn-contato{
+    color: white !important;
+    background: blue;
+    border-radius: 5px;
+    padding: 10px 20px;
+}
+
+.btn-contato:hover{
+    background: darkblue !important;
+}
+*/
+
+        #cabecalho {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 10px;
+            z-index: 1000;
+            border-bottom: 1px solid gray;
+            background-color: white;
+        }
+
+        #logo {
+            border-radius: 100%;
+            width: 69px;
+            height: 69px;
+            display: flex;
+
+        }
+
+        #textos {
+            display: flex;
+            flex-direction: column;
+        }
+
+        #t_escolar {
+            font-size: 20px;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        #p_motorista {
+            margin: 0;
+            color: gray;
+        }
+
+        #logout {
+            margin-left: auto;
+            margin-right: 40px;
+        }
+
+        #sair {
+
+            width: 22px;
+            height: 22px;
+
+        }
+
+
+
+
+
+.main{
+    display: flex;
+    align-items: center;
+    align-items: flex-start;
+    background-color: white;
+    gap: 100px;
+
+
+}
+
+.formulario{
+    background: #d9d9d9;
+            padding: 10px;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            width: 200px;
+            margin: 20px 20px;
+            box-shadow: 0 2px 10px rgb(0, 0, 0, 0.9);
+}
+
+.formulario a{
+            padding: 10px;
+            background: white;
+            border: none;
+            text-align: left;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;;
+
+        }
+
+         .formulario img {
+            width: 22px;
+            height: 22px;
+        }
+
+        .formulario a:hover {
+            background-color: darkgrey;
+            text-decoration: none;
+
+        }
+
+/*.input{
+    padding: 10px;
+            background: white;
+            border-radius: 3px;
+            text-align: left;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+}
+            */
+
+.h1{
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.pedido{
+    margin: 10px;
+}
+
+.pagamento{
+    flex: 1;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.divida{
+    background-color: #d7d7d7;
+    border-radius: 10px;
+    height: 18vh;
+    width: 120vh;
+    box-shadow: 0 2px 10px rgb(0, 0, 0, 0.9);
+    display: flex;
+}
+.dentro{
+    width: 100%;
+    margin: 30px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 5px;
+}
+
+.conta{
+    display: flex;
+    background-color: white;
+    gap: 10px
+
+}
+
+.pix{
+    border-radius: 10px;
+    height: 35vh;
+    background-color:#d7d7d7 ;
+    width: 59.3vh;
+    box-shadow: 0 2px 10px rgb(0, 0, 0, 0.9);
+
+}
+
+.qr{
+    border-radius: 10px;
+    height: 35vh;
+    background-color:#d7d7d7 ;
+    width: 59.3vh;
+    box-shadow: 0 2px 10px rgb(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+
+}
+
+.d-bancarios{
+    margin-left: 10px;
+    margin-right: 10px;
+
+}
